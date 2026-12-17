@@ -1,0 +1,31 @@
+date,anomaly_type,flag_mad,flag_if,flag_any,mad_reason
+2018-01-05,price_unit_error,True,True,True,payment_mismatch_rate
+2018-01-20,volume_drop,False,False,False,
+2018-01-22,missing_delivery_dates,True,True,True,missing_delivery_rate
+2018-02-03,duplicate_rows,True,False,True,dup_rate
+2018-02-09,payment_mismatch,True,True,True,payment_mismatch_rate
+2018-02-11,price_unit_error,True,True,True,"payment_mismatch_rate, avg_item_value"
+2018-02-15,duplicate_rows,True,False,True,dup_rate
+2018-02-16,payment_mismatch,True,True,True,payment_mismatch_rate
+2018-03-06,volume_drop,False,False,False,
+2018-03-10,missing_delivery_dates,True,True,True,missing_delivery_rate
+2018-03-11,duplicate_rows,True,False,True,dup_rate
+2018-03-16,payment_mismatch,True,True,True,payment_mismatch_rate
+2018-04-02,volume_drop,False,False,False,
+2018-04-16,price_unit_error,True,True,True,"payment_mismatch_rate, avg_item_value"
+2018-04-23,missing_delivery_dates,True,True,True,missing_delivery_rate
+2018-05-20,duplicate_rows,True,False,True,dup_rate
+2018-05-21,price_unit_error,True,True,True,payment_mismatch_rate
+2018-06-06,duplicate_rows,True,False,True,dup_rate
+2018-06-10,payment_mismatch,True,True,True,payment_mismatch_rate
+2018-06-13,missing_delivery_dates,True,True,True,missing_delivery_rate
+2018-06-19,volume_drop,False,False,False,
+2018-06-26,payment_mismatch,True,True,True,payment_mismatch_rate
+2018-07-03,payment_mismatch,True,True,True,payment_mismatch_rate
+2018-07-17,volume_drop,False,False,False,
+2018-07-23,missing_delivery_dates,True,True,True,missing_delivery_rate
+2018-08-11,price_unit_error,True,True,True,payment_mismatch_rate
+2018-08-13,missing_delivery_dates,True,True,True,missing_delivery_rate
+2018-08-14,price_unit_error,True,True,True,"payment_mismatch_rate, avg_item_value"
+2018-08-19,duplicate_rows,True,False,True,dup_rate
+2018-08-24,volume_drop,True,True,True,log_orders

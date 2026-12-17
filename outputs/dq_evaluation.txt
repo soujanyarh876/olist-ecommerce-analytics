@@ -1,0 +1,32 @@
+Data-quality monitor evaluation
+Test period 2018-01-01 to 2018-08-28, 30 planted problems per size, seed 42
+
+=== LARGE problems ===
+               method  planted_days  caught  detection_rate_pct  alerts_on_normal_days  normal_days  precision_pct
+Robust z (median/MAD)            30      29                96.7                      7          210           80.6
+     Isolation Forest            30      19                63.3                      5          210           79.2
+    Combined (either)            30      29                96.7                      8          210           78.4
+
+Detection rate (%) by problem type:
+                        flag_mad  flag_if  flag_any
+anomaly_type                                       
+duplicate_rows             100.0      0.0     100.0
+missing_delivery_dates     100.0    100.0     100.0
+payment_mismatch           100.0    100.0     100.0
+price_unit_error           100.0    100.0     100.0
+volume_drop                 83.0     17.0      83.0
+
+=== SMALL problems ===
+               method  planted_days  caught  detection_rate_pct  alerts_on_normal_days  normal_days  precision_pct
+Robust z (median/MAD)            30      25                83.3                      6          210           80.6
+     Isolation Forest            30      19                63.3                      4          210           82.6
+    Combined (either)            30      25                83.3                      7          210           78.1
+
+Detection rate (%) by problem type:
+                        flag_mad  flag_if  flag_any
+anomaly_type                                       
+duplicate_rows             100.0      0.0     100.0
+missing_delivery_dates     100.0    100.0     100.0
+payment_mismatch           100.0    100.0     100.0
+price_unit_error           100.0    100.0     100.0
+volume_drop                 17.0     17.0      17.0

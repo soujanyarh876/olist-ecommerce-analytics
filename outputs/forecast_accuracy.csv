@@ -1,0 +1,11 @@
+method,target,forecasts,MAE,MAPE_pct,coverage_pct,MAPE_h1,MAPE_h2,MAPE_h3,MAPE_h4
+moving_avg_4,orders,120,244.6,17.1,,15.4,17.9,17.3,17.9
+ets_damped,orders,120,260.4,18.2,85.0,13.6,19.1,20.0,20.2
+naive,orders,120,273.2,19.3,,13.3,20.2,21.8,21.9
+sarimax_bf,orders,120,281.7,19.8,68.3,14.4,20.8,22.0,22.0
+seasonal_naive,orders,120,916.6,57.2,,59.4,57.9,56.5,55.0
+ets_damped,revenue,120,32655.8,16.5,75.0,14.9,16.6,17.4,17.1
+moving_avg_4,revenue,120,33790.3,16.6,,15.0,16.6,17.3,17.6
+sarimax_bf,revenue,120,37644.9,18.7,70.8,14.4,19.0,20.6,20.6
+naive,revenue,120,38196.6,19.0,,14.1,19.3,21.2,21.3
+seasonal_naive,revenue,120,126792.7,58.2,,60.3,58.9,57.5,56.2
