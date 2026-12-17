@@ -1,0 +1,18 @@
+DATA QUALITY FINDINGS - Day 1
+
+1. reviews: review_id is not unique - 814 duplicate review IDs (same review linked to multiple orders).
+   Risk: double-counting when joining reviews to orders.
+
+2. Date range: 2016-09-04 to 2018-10-17. First and last months look incomplete.
+   Action: check monthly order counts and remove partial months before forecasting.
+
+3. Order status: 96,478 delivered out of all orders. Others: shipped, canceled, unavailable, invoiced, processing.
+   Decision: Revenue KPI = delivered orders only.
+
+4. customers: customer_id = 99,441 but customer_unique_id = 96,096
+   Meaning: customer_id changes with every order; customer_unique_id is the real person.
+   Action: use customer_unique_id for repeat-customer analysis.
+
+5."Payment totals reconcile with items + freight for 99.75% of delivered orders (246 exceptions, 0.02% of value)."
+
+6. I aggregate each one-to-many table to one row per order first, then join. So every join is one-to-one and the row count stays equal tO the number of orders. I verified it by checking that the fact table has exactly as many rows as the orders table.

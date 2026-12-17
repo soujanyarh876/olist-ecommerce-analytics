@@ -1,0 +1,13 @@
+# secrets - never upload your database password
+python/config.py
+
+# raw and cleaned data - link to Kaggle instead of uploading
+data/
+*.csv
+!outputs/*.csv
+
+# Python / Office clutter
+__pycache__/
+*.pyc
+~$*
+.ipynb_checkpoints/
